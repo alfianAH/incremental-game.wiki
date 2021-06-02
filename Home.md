@@ -32,9 +32,10 @@
    </td>
    <td>Alfian Aldy Hamdani
    </td>
-   <td>Menambahkan class diagram
-<p>
-Menambahkan glossary
+   <td>
+
+* Menambahkan class diagram
+* Menambahkan glossary
    </td>
   </tr>
 </table>
