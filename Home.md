@@ -15,6 +15,7 @@
    <td><strong>Changes</strong>
    </td>
   </tr>
+
   <tr>
    <td>01/06/21
    </td>
@@ -36,6 +37,20 @@
 
 * Menambahkan class diagram
 * Menambahkan glossary
+   </td>
+  </tr>
+
+  <tr>
+   <td>05/10/21
+   </td>
+   <td>1.2
+   </td>
+   <td>Alfian Aldy Hamdani
+   </td>
+   <td>
+* Mengubah versi Unity
+* Mengubah class diagram
+* Menambahkan Array Element Drawer di glossary
    </td>
   </tr>
 </table>
